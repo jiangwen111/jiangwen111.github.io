@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联大·拾光 | 北京联合大学校园生活指南</title>
+  <meta name="description" content="联大·拾光 —— 记录北京联合大学的校园生活：学习、美食、运动、社团与活动，一站了解校园里的每一天。">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23123a5a'/><text x='50' y='70' font-size='56' text-anchor='middle' fill='%23fff' font-family='serif'>拾</text></svg>">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    try {
+      var saved = localStorage.getItem("campus-theme");
+      if (saved === "dark" || (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body data-page="home">
+
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">拾</span>
+        <span>联大·拾光<small>CAMPUS LIFE</small></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" aria-current="page">首页</a></li>
+        <li><a href="life.html">校园生活</a></li>
+        <li><a href="activities.html">精彩活动</a></li>
+        <li><a href="about.html">关于我们</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="切换深色模式">
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M2.5 12h2M19.5 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 首屏 -->
+    <section class="hero">
+      <div class="hero__bg">
+        <img src="assets/img/hero.jpg" alt="秋日校园银杏大道">
+      </div>
+      <div class="hero__inner">
+        <span class="hero__eyebrow"><b>拾</b> Beijing Union University · Campus Life</span>
+        <h1>在联大，<br>把平常的日子<em>过成光</em>。</h1>
+        <p class="hero__lead">
+          从清晨的第一缕阳光，到图书馆闭馆的铃声。这里记录校园里的学习、烟火、运动与热爱，
+          也记录每一个正在发生的青春瞬间。
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="life.html">
+            逛逛校园生活
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="activities.html">
+            看看近期活动
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat"><b><span data-count="12">0</span><span class="unit">场</span></b><small>校园活动</small></div>
+          <div class="hero__stat"><b><span data-count="6">0</span><span class="unit">个</span></b><small>生活场景</small></div>
+          <div class="hero__stat"><b><span data-count="4">0</span><span class="unit">季</span></b><small>校园风景</small></div>
+          <div class="hero__stat"><b><span data-count="100" data-suffix="%">0</span></b><small>响应式适配</small></div>
+        </div>
+      </div>
+      <div class="scroll-hint" aria-hidden="true"><span>Scroll</span><i></i></div>
+    </section>
+
+    <!-- 校园速览 -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Campus Overview</span>
+          <h2 class="section-title">校园生活，有这四个关键词</h2>
+          <p class="section-desc">学习是底色，烟火是日常，运动是充电，热爱是答案。四个板块，拼出完整的校园生活。</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal" data-delay="1">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5Z"/><path d="M4 5.5v15M8 7h8M8 11h6"/></svg>
+            </div>
+            <h3>学在联大</h3>
+            <p>图书馆座位、自习空间、学术讲座与课程资源，学习这件事，先把信息找对。</p>
+            <a class="feature-card__link" href="life.html#study">了解学习场景
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="feature-card reveal" data-delay="2">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a8 8 0 0 1-16 0Z"/><path d="M8 8c0-1.5 1-2 1-3.5M12 8c0-1.5 1-2 1-3.5M16 8c0-1.5 1-2 1-3.5"/></svg>
+            </div>
+            <h3>食在联大</h3>
+            <p>食堂窗口、营业时间与人均消费，早八的豆浆和深夜的宵夜，都不能错过。</p>
+            <a class="feature-card__link" href="life.html#food">看看食堂地图
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="feature-card reveal" data-delay="3">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="4.5" r="1.8"/><path d="M9.5 20.5 12 15l-2.5-2.5 1-4.5 3.5 1 2.5 3 2.5.5"/><path d="m9.5 13.5-3.5 2M15 15l2 5.5"/></svg>
+            </div>
+            <h3>动在联大</h3>
+            <p>操场夜跑、球场比赛、校园马拉松，运动是最便宜的快乐，也是最有效的充电。</p>
+            <a class="feature-card__link" href="life.html#sport">解锁运动方式
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="feature-card reveal" data-delay="3">
+            <div class="feature-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg>
+            </div>
+            <h3>乐在联大</h3>
+            <p>社团招新、草地音乐节、志愿服务，在课堂之外，找到同频的人和真正的热爱。</p>
+            <a class="feature-card__link" href="activities.html">发现精彩活动
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 倒计时 + 一日时间轴 -->
+    <section class="section section--tint">
+      <div class="container now">
+        <div class="countdown-card reveal">
+          <span class="countdown-card__tag">Next Event · 下一场</span>
+          <h3>秋日校园文化节</h3>
+          <p class="countdown-card__date">2026 年 12 月 20 日 09:00 · 校本部中心广场</p>
+          <div class="countdown" data-countdown="2026-12-20T09:00:00+08:00" aria-label="活动倒计时">
+            <div class="countdown__cell"><b data-unit="days">00</b><small>天</small></div>
+            <div class="countdown__cell"><b data-unit="hours">00</b><small>时</small></div>
+            <div class="countdown__cell"><b data-unit="minutes">00</b><small>分</small></div>
+            <div class="countdown__cell"><b data-unit="seconds">00</b><small>秒</small></div>
+          </div>
+          <div class="countdown-card__foot">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>中心广场</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg>预计 3 小时</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M17 20a5 5 0 0 0-10 0"/><circle cx="12" cy="8" r="3.5"/></svg>全校师生</span>
+          </div>
+        </div>
+
+        <div class="reveal" data-delay="1">
+          <span class="eyebrow">A Day On Campus</span>
+          <h2 class="section-title">校园一日，从早八到晚安</h2>
+          <p class="section-desc">没有哪一天是完全相同的，但这些熟悉的时刻，会拼成大学生活最踏实的底稿。</p>
+          <ul class="timeline" style="margin-top: 28px;">
+            <li><time>07:10</time><strong>晨光里的第一节课</strong><p>提前十分钟出门，银杏大道上已经有人背着单词。</p></li>
+            <li><time>12:00</time><strong>食堂排队也值得</strong><p>二楼新出的窗口永远排队，但热气腾腾就是幸福。</p></li>
+            <li><time>15:30</time><strong>图书馆靠窗的位置</strong><p>阳光落在书页上，安静得能听见笔尖的声音。</p></li>
+            <li><time>18:40</time><strong>操场上的夜跑</strong><p>三公里后大汗淋漓，白天的烦恼也跟着被甩在身后。</p></li>
+            <li><time>21:30</time><strong>宿舍楼下的晚安</strong><p>路灯把影子拉长，明天又是值得期待的一天。</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 精选活动 -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Selected Events</span>
+          <h2 class="section-title">近期值得去的三场活动</h2>
+          <p class="section-desc">从文化节到马拉松，从社团招新到志愿行动，挑一个感兴趣的去现场感受吧。</p>
+        </div>
+        <div class="activity-grid">
+          <article class="activity-card reveal" data-delay="1">
+            <div class="activity-card__media">
+              <img src="assets/img/club.jpg" alt="校园文化节现场">
+              <div class="activity-card__date"><b>20</b><span>DEC</span></div>
+            </div>
+            <div class="activity-card__body">
+              <span class="tag">文体</span>
+              <h3>秋日校园文化节</h3>
+              <p>社团展演、创意市集与草地音乐会，一次把校园的活力和浪漫逛完。</p>
+              <div class="activity-card__meta">
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg>09:00 - 12:00</span>
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/></svg>中心广场</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="activity-card reveal" data-delay="2">
+            <div class="activity-card__media">
+              <img src="assets/img/hero.jpg" alt="校园马拉松赛道">
+              <div class="activity-card__date"><b>13</b><span>DEC</span></div>
+            </div>
+            <div class="activity-card__body">
+              <span class="tag tag--green">运动</span>
+              <h3>冬季校园马拉松</h3>
+              <p>三公里欢乐跑与五公里挑战组，完赛就有奖牌，一起用脚步丈量校园。</p>
+              <div class="activity-card__meta">
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg>08:00 - 11:00</span>
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/></svg>东区田径场</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="activity-card reveal" data-delay="3">
+            <div class="activity-card__media">
+              <img src="assets/img/library.jpg" alt="社团招新现场">
+              <div class="activity-card__date"><b>06</b><span>DEC</span></div>
+            </div>
+            <div class="activity-card__body">
+              <span class="tag tag--gold">社团</span>
+              <h3>社团招新嘉年华</h3>
+              <p>四十余个社团集中摆摊，音乐、摄影、辩论、志愿，总有一个适合你。</p>
+              <div class="activity-card__meta">
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg>10:00 - 16:00</span>
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/></svg>学生活动中心</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div style="text-align:center; margin-top: 40px;" class="reveal">
+          <a class="btn btn--line" href="activities.html">查看全部活动
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 影像墙 -->
+    <section class="section section--tint">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Campus Gallery</span>
+          <h2 class="section-title">镜头里的联大</h2>
+          <p class="section-desc">四张照片，四个瞬间。校园的美，往往藏在赶路时来不及抬头的地方。</p>
+        </div>
+        <div class="gallery reveal">
+          <figure><img src="assets/img/hero.jpg" alt="银杏大道"><figcaption>秋日 · 银杏大道</figcaption></figure>
+          <figure><img src="assets/img/library.jpg" alt="图书馆自习室"><figcaption>午后 · 图书馆</figcaption></figure>
+          <figure><img src="assets/img/canteen.jpg" alt="食堂餐盘"><figcaption>日常 · 食堂二楼</figcaption></figure>
+          <figure><img src="assets/img/club.jpg" alt="社团招新"><figcaption>热闹 · 社团招新</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta reveal">
+          <h2>你的校园故事，<br>从一次出发开始。</h2>
+          <p>去参加一场活动，认识一个新朋友，或者只是绕远路看看校园。</p>
+          <a class="btn" href="activities.html">立即报名活动
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">拾</span>
+            <span>联大·拾光<small>CAMPUS LIFE</small></span>
+          </a>
+          <p>一个属于校园生活的信息小站，记录学习、烟火、运动与热爱。本站为课程作业演示站点。</p>
+        </div>
+        <div class="footer-col">
+          <h4>快速导航</h4>
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="life.html">校园生活</a></li>
+            <li><a href="activities.html">精彩活动</a></li>
+            <li><a href="about.html">关于我们</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>生活板块</h4>
+          <ul>
+            <li><a href="life.html#study">学在联大</a></li>
+            <li><a href="life.html#food">食在联大</a></li>
+            <li><a href="life.html#sport">动在联大</a></li>
+            <li><a href="life.html#fun">乐在联大</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>课程信息</h4>
+          <ul>
+            <li>课程：软件工程专业导论</li>
+            <li>作业：校园生活主题网站</li>
+            <li>技术：HTML5 / CSS3 / JavaScript</li>
+            <li>部署：GitHub Pages</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> 联大·拾光 · 校园生活主题站</span>
+        <span>页面数据均为示例，仅用于课程作业展示</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="返回顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
